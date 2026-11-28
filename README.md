@@ -11,7 +11,7 @@ brew install --cask habitusnet/tap/ai-switch
 brew upgrade --cask ai-switch
 ```
 
-The cask installs the same Developer ID–signed, notarized DMG as the download on [aiswitch.toolman.ch](https://aiswitch.toolman.ch/download.html). It will appear here with the first public release.
+The cask installs the same Developer ID–signed, notarized DMG as the download on [aiswitch.toolman.ch](https://aiswitch.toolman.ch/download).
 
 `brew uninstall --cask ai-switch` removes the app and keeps its data. `brew uninstall --zap --cask ai-switch` also moves its data folder, including the recovery history, to the Trash.
 
