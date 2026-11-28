@@ -7,6 +7,7 @@ Homebrew casks for apps published by Habitusnet Consulting AG.
 AI Switch shows what Apple Intelligence, Siri and coding agents can reach on your Mac. It needs a Mac with Apple silicon and macOS 27.0 or later.
 
 ```sh
+brew trust --cask habitusnet/tap/ai-switch   # Homebrew 7 and later
 brew install --cask habitusnet/tap/ai-switch
 brew upgrade --cask ai-switch
 ```
